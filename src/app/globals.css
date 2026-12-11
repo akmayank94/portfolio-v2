@@ -1,0 +1,101 @@
+@import "tailwindcss";
+
+:root {
+  --bg-primary: #090909;
+  --bg-surface: #0f0f0f;
+  --bg-elevated: #141414;
+  --text-primary: #f4f4f0;
+  --text-secondary: #a1a1aa;
+  --text-muted: #71717a;
+  --grid-line: rgba(255, 255, 255, 0.18);
+  --grid-line-subtle: rgba(255, 255, 255, 0.1);
+  --grid-cross: rgba(255, 255, 255, 0.55);
+  --accent: #ff6b00;
+  --accent-hover: #ff8533;
+}
+
+html.light {
+  --bg-primary: #f4f3ee;
+  --bg-surface: #eceae3;
+  --bg-elevated: #e5e2d9;
+  --text-primary: #111111;
+  --text-secondary: #3f3f46;
+  --text-muted: #636369;
+  --grid-line: rgba(17, 17, 17, 0.2);
+  --grid-line-subtle: rgba(17, 17, 17, 0.1);
+  --grid-cross: rgba(17, 17, 17, 0.55);
+  --accent: #d94e00;
+  --accent-hover: #b84200;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+  overflow-x: hidden;
+}
+
+body {
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+  font-family: var(--font-dm-sans), system-ui, -apple-system, sans-serif;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.font-display {
+  font-family: var(--font-anton), Impact, sans-serif;
+}
+
+.font-mono-tech {
+  font-family: var(--font-ibm-plex-mono), ui-monospace, SFMono-Regular, monospace;
+}
+
+/* Crisp Swiss architectural crosshair (+) */
+.swiss-cross {
+  position: absolute;
+  width: 11px;
+  height: 11px;
+  pointer-events: none;
+  z-index: 20;
+}
+
+.swiss-cross::before,
+.swiss-cross::after {
+  content: "";
+  position: absolute;
+  background-color: var(--grid-cross);
+}
+
+.swiss-cross::before {
+  top: 5px;
+  left: 0;
+  width: 11px;
+  height: 1px;
+}
+
+.swiss-cross::after {
+  left: 5px;
+  top: 0;
+  width: 1px;
+  height: 11px;
+}
+
+/* Subtle scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: var(--bg-primary);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--grid-line);
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--accent);
+}
