@@ -1,44 +1,41 @@
-# Mayank — Interactive 3D Data Science & Applied AI Portfolio
+# MAYANK — Machine Learning & Data Systems (Portfolio v2)
 
-An interactive, performance-optimized personal portfolio built with **Next.js 16**, **Three.js (React Three Fiber)**, **Tailwind CSS**, **Framer Motion**, and a **Gemini-powered AI Portfolio Copilot**.
+[[https://img.shields.io/badge/LIVE_DEMO-PORTFOLIO_V2-FF6B00?style=for-the-badge]](https://portfolio-v2-eta-rosy-80.vercel.app/)
+[[https://img.shields.io/badge/Next.js-16-090909?style=for-the-badge&logo=next.js]](https://nextjs.org/)
+[[https://img.shields.io/badge/Three.js-WebGL-090909?style=for-the-badge&logo=three.dot.js]](https://threejs.org/)
+[[https://img.shields.io/badge/Gemini_API-Copilot-090909?style=for-the-badge]](https://ai.google.dev/)
 
-> **Live Demo:** *(Add your Vercel URL here once deployed)*
+A Swiss Brutalist, architectural 3D portfolio built with **Next.js (App Router)**, **React Three Fiber (Three.js)**, **Tailwind CSS**, and a **Gemini-powered AI Copilot** grounded directly in my resume and project benchmarks.
+
+> **Live Site (v2):** https://portfolio-v2-eta-rosy-80.vercel.app/  
+> **v1 Archive:** https://mayank-portfolio-tau-ten.vercel.app/
 
 ---
 
-## Key Features
+## Design & Interactive Highlights
 
-- **VaultVerse-Inspired Hero & Scroll Parallax:** Matte Obsidian + Warm Gold / Electric Cyan theme with a live 3D glowing Node-Mesh graph, smooth scroll parallax, and a custom 3D smiling avatar with real eye-socket mouse tracking and natural blinking.
-- **Featured Projects Video Slider & Split Case-Study Modal:** Auto-looped, muted demo videos behind a floating frosted-glass title pill, opening into a keyboard-navigable (`←` / `→` / `ESC`) split modal with key performance metrics and live links.
-- **Scroll-Driven 3D Skills Spiral Vortex:** Interactive Three.js curved-card spiral showcasing 9 core technical areas with custom translucent 3D backdrops, vector emblems, and tool inspection popups.
-- **AI Portfolio Copilot (RAG):** Ask natural-language questions about my projects, skills, or background—powered by a secure Next.js API route (`gemini-3.5-flash-lite`) that dynamically formats responses into Markdown tables, bullet lists, or concise summaries.
-- **Studio UX Details:** Smooth scrolling (Lenis), Dark / Light mode toggle, desktop ambient cursor spotlight, `Ctrl + K` Command Palette, and mobile/tablet responsive layouts.
+- **Swiss Architectural Grid:** Full-bleed hairline borders, `+` corner crosshairs, `Anton` display typography, `IBM Plex Mono` telemetry, and a single deliberate `#FF6B00` Burnt Signal Amber accent (with Dark & Light theme toggle).
+- **WebGL 3D Node Wave:** Custom procedural Three.js geometric mesh responding smoothly to cursor movement.
+- **Shipped Systems Showcase:** Framed auto-looping `.mp4` live project demos with a split case-study modal, benchmark strips, keyboard navigation (`← / → / Esc`), and direct Live Demo + GitHub links.
+- **Interactive 3D Stack & Systems Inspector:** Two-column capability matrix (`01–09`) paired with a live WebGL 3D stage rendering high-DPI technical schematics for each skill domain.
+- **Ask My AI Copilot:** Built-in Gemini assistant (`gemini-3.5-flash-lite`) with Markdown table and bullet rendering for instant recruiter Q&A.
+- **Quick Command Menu (`Ctrl + K`):** Keyboard-first navigation palette to jump sections, open the resume PDF, or copy contact details in one click.
 
 ---
 
 ## Featured Projects
 
-| Project | Domain | Key Highlights | Live Link |
-| :--- | :--- | :--- | :--- |
-| **Flowgraph NIDS** | Graph Neural Networks · Cybersecurity | 47.5M records, 20,000+ flows/s on CPU, 0.983 PR-AUC @ 1% FPR | [Live Demo](https://flowgraph-nids.vercel.app/) |
-| **DeepGuard** | Computer Vision · Applied AI | 5-branch multi-signal deepfake detector, 0.916 AUC on FaceForensics++ | [Live Demo](https://mynkey-deepguard.hf.space/) |
-| **StaySense AI** | Data Analytics · Power BI | 279K+ listings & 5.37M reviews across 10 cities, 32 DAX measures | [Live Demo](https://mynkey-staysense-airbnb-intelligence.hf.space/) |
-
----
-
-## Tech Stack
-
-- **Framework:** Next.js 16 (App Router), React, TypeScript
-- **Styling & Motion:** Tailwind CSS, Framer Motion, Lenis Smooth Scroll, Lucide Icons
-- **3D & Graphics:** Three.js, React Three Fiber (`@react-three/fiber`), `@react-three/drei`
-- **AI Copilot:** Google GenAI SDK (`@google/genai`), `react-markdown`, `remark-gfm`
-- **Deployment:** Vercel
+| # | Project | Highlights | Links |
+| :- | :------ | :--------- | :---- |
+| **01** | **StaySense AI** | Python + PostgreSQL warehouse (31.8K listings, 2.11M reviews), leak-free LightGBM pricing model (-40.3% error with SHAP), 3-page Power BI dashboard, and FastAPI Text-to-SQL + RAG Analyst (20/20 evals). | [Live Demo](https://mynkey-staysense-airbnb-intelligence.hf.space) · [GitHub](https://github.com/akmayank94/airbnb-market-intelligence) |
+| **02** | **Flowgraph NIDS** | Graph Neural Network trained on 47.5M flow records; runs at 20,000+ flows/sec on CPU; beat tuned LightGBM at 1% FPR (0.983 PR-AUC) with explainable evidence cards (97.8% attack-type accuracy). | [Live Demo](https://flowgraph-nids.vercel.app) · [GitHub](https://github.com/akmayank94/flowgraph-nids) |
+| **03** | **DeepGuard** | 5-branch multi-signal deepfake video detector (image flaws, skin texture, camera noise, facial pulse) evaluated with strict video-level splits (0.916 AUC on FF++, 0.727 AUC on unseen Celeb-DF v2). | [Live Demo](https://mynkey-deepguard.hf.space/) · [GitHub](https://github.com/akmayank94/deepguard) |
 
 ---
 
 ## Run Locally
 
-1. **Clone the repository:**
-   ```bash
-   git clone [https://github.com/akmayank94/portfolio.git](https://github.com/akmayank94/portfolio.git)
-   cd portfolio
+```bash
+git clone https://github.com/akmayank94/portfolio-v2.git
+cd portfolio-v2
+npm install
