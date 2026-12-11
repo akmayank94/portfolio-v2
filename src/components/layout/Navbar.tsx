@@ -43,7 +43,6 @@ export function Navbar() {
           <span className="swiss-cross -bottom-[6px] -left-[6px]" />
           <span className="swiss-cross -bottom-[6px] -right-[6px]" />
 
-          {/* Flexible architectural row: never merges or clips on 125%+ zoom */}
           <div className="flex items-stretch justify-between min-h-[50px] font-mono-tech text-[11px] sm:text-xs tracking-[0.13em] uppercase">
             {/* Left cell: Brand */}
             <div className="px-4 sm:px-5 py-3 flex items-center shrink-0 xl:border-r border-[var(--grid-line)]">
@@ -55,13 +54,13 @@ export function Navbar() {
               </a>
             </div>
 
-            {/* Center cell: Coordinates (flexes smoothly, hides automatically before colliding) */}
+            {/* Center cell: Coordinates */}
             <div className="hidden xl:flex flex-1 min-w-[160px] px-4 py-3 items-center justify-center border-r border-[var(--grid-line)] text-[var(--text-secondary)] whitespace-nowrap">
               DELHI 28.6°N
             </div>
 
-            {/* Right cell: Links + Resume + Theme Toggle */}
-            <div className="px-4 sm:px-5 py-3 flex items-center justify-end gap-4 lg:gap-5 shrink-0">
+            {/* Right cell: Links + Highlighted Resume + Theme Toggle */}
+            <div className="px-4 sm:px-5 py-2.5 flex items-center justify-end gap-4 lg:gap-5 shrink-0">
               <nav className="hidden md:flex items-center gap-4 lg:gap-5">
                 {navLinks.map((item) => (
                   <a
@@ -76,9 +75,9 @@ export function Navbar() {
                   href="/resume/Mayank_Resume.pdf"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="text-[var(--text-primary)] hover:text-[var(--accent)] transition-colors whitespace-nowrap"
+                  className="px-2.5 py-1 border border-[var(--accent)] text-[var(--accent)] hover:bg-[var(--accent)] hover:text-[#090909] font-semibold transition-colors whitespace-nowrap"
                 >
-                  RESUME
+                  RESUME ↗
                 </a>
               </nav>
 
@@ -121,7 +120,7 @@ export function Navbar() {
                 target="_blank"
                 rel="noopener noreferrer"
                 onClick={() => setMobileOpen(false)}
-                className="py-1.5 text-[var(--accent)] font-medium"
+                className="mt-1 px-3 py-2 border border-[var(--accent)] text-[var(--accent)] text-center font-semibold hover:bg-[var(--accent)] hover:text-[#090909] transition-colors"
               >
                 RESUME ↗
               </a>
